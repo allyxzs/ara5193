@@ -1,0 +1,33 @@
+{
+ "n": 5193,
+ "name": "Digital Farming Games Guide",
+ "function": "Interactive digital farming games guide with educational guidance, myths and truths and FAQs",
+ "palette": "#e76f51",
+ "layout": "headset",
+ "port": 51930,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  21.0,
+  2.33,
+  16.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (digital farm seasons)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 98 V58 M60 58 q-22 2-26-20 q20-2 26 12 M60 52 q22 2 26-20 q-20-2-26 12\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 98 h72 M32 108 h56\" stroke=\"#e76f51\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"5\"/></svg>"
+}
