@@ -1,0 +1,10 @@
+name: ara5193
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Farming Games Guide — Interactive digital farming games guide with educational guidance, myths and truths and FAQs (ARA 5193, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5193:
+    main: src/main.cr
